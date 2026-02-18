@@ -1,0 +1,50 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Secrets / environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Python backend (blog_app)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+.eggs/
+
+# Flutter frontend (blog_app_frontend)
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Build outputs (both apps)
+build/
+dist/
+coverage/
+blog_app_frontend/build/
+blog_app_frontend/android/app/debug/
+blog_app_frontend/android/app/profile/
+blog_app_frontend/android/app/release/
+
+# Logs / runtime files
+*.log
